@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600&display=swap');
+
+body {
+  font-family: 'Comfortaa', sans-serif;
+  background-color: #ffffff;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 1s ease-out;
+}
+
+/* ===== HEADER ===== */
+header {
+  text-align: center;
+  padding: 30px 15px;
+  border-bottom: 1px solid #d4af37;
+  color: #4f956c;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+  color: #b08c4f;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 1.1em;
+  color: #4f956c;
+  margin-top: 5px;
+}
+
+/* ===== MAIN CARD ===== */
+main {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  padding: 25px;
+  margin: 30px auto;
+  border-radius: 20px;
+  border: 1.5px solid #d4af37;
+  box-shadow: 0 6px 25px rgba(212, 175, 55, 0.08);
+  animation: slideUp 0.8s ease-out;
+}
+
+section {
+  margin-bottom: 25px;
+}
+
+h2 {
+  border-bottom: 1px solid #d4af37;
+  padding-bottom: 5px;
+  color: #4f956c;
+  font-weight: 600;
+}
+
+/* ===== INPUTS ===== */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #d4af37;
+  border-radius: 8px;
+  font-size: 1em;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4f956c;
+  box-shadow: 0 0 8px rgba(79, 149, 108, 0.3);
+}
+
+/* ===== MAIN BUTTON ===== */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background-color: #a6d8b0;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(79, 149, 108, 0.15);
+}
+
+button:hover {
+  background-color: #86c599;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(79, 149, 108, 0.25);
+}
+
+button:active {
+  transform: scale(0.98);
+  box-shadow: 0 3px 10px rgba(79, 149, 108, 0.2);
+}
+
+/* ===== ORDERS LIST ===== */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  border: 1px solid #d4af37;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+  background-color: #fff;
+}
+
+li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.07);
+}
+
+/* ===== CARD HEADER ===== */
+.card-header {
+  background: #eaf8f0;
+  padding: 12px 15px;
+  display: flex;
+  justify-content: space-between;
+  color: #4f956c;
+  font-weight: bold;
+  cursor: pointer;
+  border-bottom: 1px solid #d4af37;
+}
+
+/* ===== CARD BODY — плавное раскрытие ===== */
+.card-body {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 15px;
+  transition: max-height 0.4s ease, padding 0.4s ease;
+  color: #555;
+}
+
+li.active .card-body {
+  max-height: 400px; /* подстраивай под контент */
+  padding: 15px;
+}
+
+/* ===== INSIDE BUTTONS ===== */
+.card-body button {
+  width: auto;
+  padding: 10px 15px;
+  margin-top: 5px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Telegram кнопка — аккуратный золотой стиль */
+.card-body button:first-of-type {
+  background-color: #d4af37;
+  color: #fff;
+  box-shadow: 0 3px 8px rgba(212, 175, 55, 0.25);
+}
+
+.card-body button:first-of-type:hover {
+  background-color: #b08c4f;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(212, 175, 55, 0.35);
+}
+
+/* Delete кнопка — мягкий пастельный стиль */
+.card-body .delete-btn {
+  background-color: #f8d2b2;
+  color: #5a1e0e;
+  box-shadow: 0 3px 8px rgba(240, 128, 96, 0.15);
+}
+
+.card-body .delete-btn:hover {
+  background-color: #f2a883;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(240, 128, 96, 0.25);
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TeenJobs — Подработка для подростков</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>TeenJobs</h1>
+    <p>Подработка для подростков</p>
+  </header>
+
+  <main>
+    <section id="add-order">
+      <h2>Добавить заказ</h2>
+      <input type="text" id="order-title" placeholder="Название задания">
+      <input type="text" id="order-price" placeholder="Цена, ₽">
+      <input type="text" id="order-desc" placeholder="Описание">
+      <input type="text" id="order-telegram" placeholder="Telegram ник (например @teenhelper)">
+      <button id="add-btn">Добавить</button>
+    </section>
+
+    <section id="orders-list">
+      <h2>Список заказов</h2>
+      <ul id="orders-ul"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
